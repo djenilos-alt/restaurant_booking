@@ -1,0 +1,51 @@
+{% extends "base.html" %}
+
+{% block title %}La Tavola — ресторан европейской кухни{% endblock %}
+
+{% block content %}
+
+<section class="hero-section text-white text-center">
+    <div class="container py-5">
+        <h1 class="display-3 fw-bold">Добро пожаловать в La Tavola</h1>
+
+        <p class="lead mt-3">
+            Место, где встречаются вкус, уют и европейские традиции.
+        </p>
+
+        <p class="mt-3">
+            Откройте для себя атмосферу современного ресторана
+            европейской кухни.
+        </p>
+
+        <a href="/bookings/" class="btn btn-warning btn-lg mt-3">
+            Забронировать столик
+        </a>
+    </div>
+</section>
+
+<section class="container py-5">
+    <div class="row text-center">
+        <div class="col-md-4 mb-4">
+            <h3>Европейская кухня</h3>
+            <p>
+                Блюда, вдохновлённые кулинарными традициями Европы.
+            </p>
+        </div>
+
+        <div class="col-md-4 mb-4">
+            <h3>Уютная атмосфера</h3>
+            <p>
+                Комфортные залы для встреч с друзьями и близкими.
+            </p>
+        </div>
+
+        <div class="col-md-4 mb-4">
+            <h3>Онлайн-бронирование</h3>
+            <p>
+                Выберите удобную дату и время посещения ресторана.
+            </p>
+        </div>
+    </div>
+</section>
+
+{% endblock %}

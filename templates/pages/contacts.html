@@ -1,0 +1,59 @@
+{% extends "base.html" %}
+
+{% block title %}Контакты — La Tavola{% endblock %}
+
+{% block content %}
+
+<section class="container py-5">
+    <div class="text-center mb-5">
+        <h1 class="display-4 fw-bold">Контакты</h1>
+        <p class="lead">
+            Будем рады видеть вас в ресторане La Tavola!
+        </p>
+    </div>
+
+    <div class="row justify-content-center">
+        <div class="col-lg-8">
+            <div class="card shadow-sm">
+                <div class="card-body p-4">
+                    <h2 class="mb-4">Наши контактные данные</h2>
+
+                    {% if restaurant %}
+                        <p>
+                            <strong>Адрес:</strong>
+                            {{ restaurant.address|default:"Уточняется" }}
+                        </p>
+
+                        <p>
+                            <strong>Телефон:</strong>
+                            {{ restaurant.phone|default:"Уточняется" }}
+                        </p>
+
+                        <p>
+                            <strong>Email:</strong>
+                            {{ restaurant.email|default:"Уточняется" }}
+                        </p>
+
+                        <p>
+                            <strong>Часы работы:</strong><br>
+                            {{ restaurant.opening_hours|default:"Уточняются"|linebreaksbr }}
+                        </p>
+                    {% else %}
+                        <p>Информация о ресторане пока не заполнена.</p>
+                    {% endif %}
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="text-center mt-5">
+        <h2>Планируете посетить нас?</h2>
+        <p>Забронируйте столик заранее.</p>
+
+        <a href="/bookings/" class="btn btn-warning btn-lg">
+            Забронировать столик
+        </a>
+    </div>
+</section>
+
+{% endblock %}
